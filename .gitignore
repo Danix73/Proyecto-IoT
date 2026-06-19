@@ -1,0 +1,17 @@
+# Datos persistentes generados por Docker
+mysql_data/
+grafana_data/
+nodered_data/
+
+# Variables y secretos locales
+.env
+secrets.*
+*.key
+
+# Temporales
+*.log
+*.tmp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
